@@ -24,3 +24,12 @@ The template for the app can be prepared so that all the coding that is needed i
 3. Change the default student name
 4. Change the default course
 5. Change the default modules
+
+Without the default values in the code then students would need to:-
+
+1. Create a new course
+2. Create four new modules
+3. Add four modules to the course
+4. Add four marks for the modules
+
+Every time the code is changed and needs re-testing.
