@@ -12,6 +12,15 @@ It has the following advantages:-
 
 ### Disadvantages
 1. It requires one extra class (ModuleMark)
-2. The Student class should not really be responsible for calculating a final mark and grade
 
 ![Proposed Design](https://github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app213-grades/tests/app213-01.jpg)
+
+## Student Coding
+I found that by adding two constructors, one which has no parameters made it much easier to repeatedly tests the application.  
+The template for the app can be prepared so that all the coding that is needed is
+
+1. Add the convertToGrade(int mark) method
+2. Add the calculateGrade(MarksList) method
+3. Change the default student name
+4. Change the default course
+5. Change the default modules
