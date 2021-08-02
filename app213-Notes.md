@@ -3,7 +3,7 @@
 The following design is I believe a better model for the real problem domain of BNU courses and modules.
 It is based on the BNU systems, an example of which is shown below
 ![BNU Systems](https://github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app213-grades/tests/app213-02.jpg)  
-It has the following advantages:-
+It has the following advantages compared to last years app03:-
 ### Advantages
 1. Many students can enrol on a course (as in app231-enrolments)
 2. 4 Modules can be added to a course.
