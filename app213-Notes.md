@@ -1,6 +1,8 @@
 # Notes on new app231-grades
 ## Proposed new design
-The following design is I believe a better model for the real problem domain of BNU courses and modules.  
+The following design is I believe a better model for the real problem domain of BNU courses and modules.
+It is based on the BNU systems, an example of which is shown below
+![BNU Systems](https://github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app213-grades/tests/app213-02.jpg)  
 It has the following advantages:-
 ### Advantages
 1. Many students can enrol on a course (as in app231-enrolments)
